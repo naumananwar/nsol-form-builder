@@ -1,0 +1,612 @@
+.nsol-form-wrapper {
+    margin: 24px 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    line-height: 1.6;
+    color: #1e1e1e;
+}
+
+.nsol-form {
+    max-width: 100%;
+}
+
+.nsol-form-layout-vertical .nsol-field {
+    margin-bottom: 22px;
+}
+
+.nsol-form-layout-horizontal .nsol-field {
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    min-width: 200px;
+}
+
+.nsol-label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #1e1e1e;
+    font-size: 14px;
+    letter-spacing: -0.01em;
+}
+
+.nsol-required {
+    color: #d63638;
+    font-weight: 700;
+}
+
+.nsol-input,
+.nsol-textarea,
+.nsol-select {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid #d0d5dd;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #1e1e1e;
+    background: #fff;
+    transition: all .2s ease;
+    box-sizing: border-box;
+    box-shadow: 0 1px 2px rgba(16,24,40,.05);
+}
+
+.nsol-input:hover,
+.nsol-textarea:hover,
+.nsol-select:hover {
+    border-color: #98a2b3;
+}
+
+.nsol-input:focus,
+.nsol-textarea:focus,
+.nsol-select:focus {
+    border-color: #2271b1;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(34,113,177,.12);
+}
+
+.nsol-textarea {
+    min-height: 110px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.nsol-select {
+    appearance: auto;
+    cursor: pointer;
+}
+
+.nsol-multiselect {
+    min-height: 110px;
+}
+
+.nsol-radio-group,
+.nsol-checkbox-group {
+    margin: 6px 0;
+    background: #fafafa;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 1px solid #f0f0f1;
+}
+
+.nsol-radio-layout-vertical .nsol-radio-label,
+.nsol-checkbox-layout-vertical .nsol-checkbox-label {
+    display: block;
+    padding: 6px 0;
+}
+
+.nsol-radio-layout-horizontal .nsol-radio-label,
+.nsol-checkbox-layout-horizontal .nsol-checkbox-label {
+    display: inline-flex;
+    margin-right: 20px;
+    padding: 6px 0;
+}
+
+.nsol-radio-label,
+.nsol-checkbox-label {
+    font-size: 14px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #1e1e1e;
+    transition: color .15s ease;
+}
+
+.nsol-radio-label:hover,
+.nsol-checkbox-label:hover {
+    color: #2271b1;
+}
+
+.nsol-radio,
+.nsol-checkbox {
+    width: auto;
+    margin: 0;
+    accent-color: #2271b1;
+}
+
+.nsol-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all .2s ease;
+    text-decoration: none;
+    line-height: 1.4;
+    gap: 6px;
+}
+
+.nsol-btn-submit {
+    background: #2271b1;
+    color: #fff;
+    box-shadow: 0 1px 2px rgba(16,24,40,.05);
+}
+
+.nsol-btn-submit:hover {
+    background: #135e96;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(34,113,177,.2);
+}
+
+.nsol-btn-submit:active {
+    transform: translateY(0);
+}
+
+.nsol-btn-submit:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.nsol-btn-prev {
+    background: #fff;
+    color: #344054;
+    border: 1.5px solid #d0d5dd;
+}
+
+.nsol-btn-prev:hover {
+    background: #f9fafb;
+    border-color: #98a2b3;
+}
+
+.nsol-btn-next {
+    background: #2271b1;
+    color: #fff;
+}
+
+.nsol-btn-next:hover {
+    background: #135e96;
+}
+
+.nsol-form-submit {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #f0f0f1;
+}
+
+.nsol-form-status {
+    margin-top: 16px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nsol-form-status.nsol-success {
+    background: #ecfdf3;
+    color: #067647;
+    border: 1px solid #abefc6;
+}
+
+.nsol-form-status.nsol-error {
+    background: #fef3f2;
+    color: #b42318;
+    border: 1px solid #fecdca;
+}
+
+.nsol-field-error {
+    color: #b42318;
+    font-size: 13px;
+    margin-top: 6px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.nsol-page-navigation {
+    display: flex;
+    justify-content: space-between;
+    margin: 24px 0 0;
+    padding-top: 20px;
+    border-top: 1px solid #f0f0f1;
+}
+
+.nsol-progress-bar {
+    background: #f0f0f1;
+    border-radius: 100px;
+    height: 8px;
+    margin-bottom: 24px;
+    position: relative;
+    overflow: hidden;
+}
+
+.nsol-progress-bar-fill {
+    background: linear-gradient(90deg, #2271b1, #2b8ad9);
+    height: 100%;
+    border-radius: 100px;
+    transition: width .4s ease;
+}
+
+.nsol-progress-steps {
+    text-align: center;
+    font-size: 13px;
+    color: #667085;
+    margin-top: 6px;
+    font-weight: 500;
+}
+
+.nsol-form-fields {
+    position: relative;
+}
+
+.nsol-form-page {
+    animation: nsolFadeIn .35s ease;
+}
+
+@keyframes nsolFadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.nsol-file-upload {
+    margin: 4px 0;
+}
+
+.nsol-file-input {
+    width: 100%;
+    padding: 10px 0;
+    font-size: 14px;
+}
+
+.nsol-file-input::file-selector-button {
+    padding: 8px 16px;
+    border: 1.5px solid #d0d5dd;
+    border-radius: 6px;
+    background: #fff;
+    color: #344054;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all .15s ease;
+    margin-right: 12px;
+}
+
+.nsol-file-input::file-selector-button:hover {
+    background: #f9fafb;
+    border-color: #98a2b3;
+}
+
+.nsol-file-info {
+    margin-top: 6px;
+}
+
+.nsol-file-info small {
+    color: #667085;
+    font-size: 12px;
+}
+
+.nsol-rating {
+    direction: ltr;
+}
+
+.nsol-stars {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    gap: 4px;
+}
+
+.nsol-star {
+    display: inline-block;
+    position: relative;
+}
+
+.nsol-star input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.nsol-star label {
+    font-size: 30px;
+    color: #e0e0e0;
+    cursor: pointer;
+    transition: color .2s ease;
+    line-height: 1;
+}
+
+.nsol-star input:checked ~ label,
+.nsol-star label:hover,
+.nsol-star label:hover ~ label {
+    color: #f5a623;
+}
+
+.nsol-heading {
+    margin: 20px 0 12px;
+    color: #1e1e1e;
+}
+
+.nsol-paragraph {
+    margin: 12px 0;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.nsol-html-content {
+    margin: 12px 0;
+}
+
+.nsol-divider {
+    margin: 20px 0;
+    border: none;
+    border-top: 1.5px solid #e0e0e0;
+}
+
+.nsol-captcha {
+    margin: 4px 0;
+}
+
+.nsol-captcha-input {
+    max-width: 140px;
+}
+
+.nsol-form-wrapper .nsol-field[data-condition="1"] {
+    display: none;
+}
+
+.nsol-field-width-half {
+    display: inline-block;
+    width: calc(50% - 12px);
+    margin-right: 10px;
+    vertical-align: top;
+    box-sizing: border-box;
+}
+
+.nsol-field-width-third {
+    display: inline-block;
+    width: calc(33.333% - 10px);
+    margin-right: 8px;
+    vertical-align: top;
+    box-sizing: border-box;
+}
+
+.nsol-field-width-two-thirds {
+    display: inline-block;
+    width: calc(66.666% - 10px);
+    margin-right: 8px;
+    vertical-align: top;
+    box-sizing: border-box;
+}
+
+.nsol-field-width-half:nth-child(2n),
+.nsol-field-width-third:nth-child(3n),
+.nsol-field-width-two-thirds:nth-child(2n) {
+    margin-right: 0;
+}
+
+@media (max-width: 768px) {
+    .nsol-field-width-half,
+    .nsol-field-width-third,
+    .nsol-field-width-two-thirds {
+        width: 100%;
+        margin-right: 0;
+    }
+}
+
+.nsol-likert-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 13px;
+}
+
+.nsol-likert-table th,
+.nsol-likert-table td {
+    padding: 10px 12px;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.nsol-likert-table thead th {
+    background: #f9fafb;
+    font-weight: 600;
+    color: #344054;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .03em;
+}
+
+.nsol-likert-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.nsol-likert-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+.nsol-likert-row-label {
+    font-weight: 600;
+    text-align: left !important;
+    color: #344054;
+}
+
+.nsol-likert-cell {
+    text-align: center;
+}
+
+.nsol-likert-radio {
+    accent-color: #2271b1;
+    cursor: pointer;
+    width: 16px;
+    height: 16px;
+}
+
+.nsol-nps {
+    margin: 4px 0;
+}
+
+.nsol-nps-scale {
+    display: flex;
+    gap: 4px;
+    align-items: stretch;
+}
+
+.nsol-nps-label {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+.nsol-nps-label input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.nsol-nps-num {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: #f9fafb;
+    border: 1.5px solid #e5e7eb;
+    font-size: 13px;
+    font-weight: 600;
+    color: #344054;
+    transition: all .2s ease;
+}
+
+.nsol-nps-label input:checked + .nsol-nps-num {
+    background: #2271b1;
+    border-color: #2271b1;
+    color: #fff;
+    box-shadow: 0 2px 4px rgba(34,113,177,.25);
+}
+
+.nsol-nps-label:hover .nsol-nps-num {
+    border-color: #2271b1;
+    background: #f0f6fc;
+}
+
+.nsol-nps-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+    font-size: 12px;
+    color: #667085;
+    font-weight: 500;
+}
+
+.nsol-signature {
+    margin: 4px 0;
+}
+
+.nsol-signature-canvas {
+    border-radius: 8px;
+    touch-action: none;
+}
+
+.nsol-btn-clear-sig {
+    font-size: 12px !important;
+    padding: 6px 14px !important;
+    background: #fff !important;
+    border: 1.5px solid #d0d5dd !important;
+    border-radius: 6px !important;
+    cursor: pointer;
+    color: #344054;
+    font-weight: 500;
+    transition: all .15s ease;
+}
+
+.nsol-btn-clear-sig:hover {
+    background: #f9fafb !important;
+    border-color: #98a2b3 !important;
+}
+
+.nsol-file-input {
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .nsol-form-layout-horizontal .nsol-field {
+        display: block;
+        margin-right: 0;
+        min-width: 0;
+    }
+
+    .nsol-likert-table {
+        font-size: 12px;
+    }
+
+    .nsol-likert-table th,
+    .nsol-likert-table td {
+        padding: 6px 8px;
+    }
+
+    .nsol-nps-scale {
+        gap: 2px;
+    }
+
+    .nsol-nps-num {
+        width: 30px;
+        height: 30px;
+        font-size: 12px;
+    }
+}
+
+/* ---------- 1.2.0: feedback and accessibility ---------- */
+.nsol-field.nsol-has-error .nsol-input,
+.nsol-field.nsol-has-error .nsol-textarea,
+.nsol-field.nsol-has-error .nsol-select,
+.nsol-field.nsol-has-error .nsol-signature-canvas { border-color: #d63638 !important; box-shadow: 0 0 0 3px rgba(214,54,56,.12); }
+.nsol-field-error { color: #b32d2e; font-size: 13px; margin-top: 6px; }
+.nsol-form input:focus-visible,
+.nsol-form select:focus-visible,
+.nsol-form textarea:focus-visible,
+.nsol-form button:focus-visible { outline: 2px solid #2271b1; outline-offset: 2px; }
+.nsol-form-status { margin-top: 16px; }
+.nsol-btn[disabled] { opacity: .7; cursor: not-allowed; }
+.nsol-btn.nsol-loading::before {
+    content: ""; display: inline-block; width: 12px; height: 12px; margin-right: 8px;
+    border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%;
+    animation: nsol-spin .7s linear infinite; vertical-align: -1px;
+}
+@keyframes nsol-spin { to { transform: rotate(360deg); } }
+.nsol-progress-steps { font-size: 13px; color: #667085; margin-top: 6px; }
+@media (max-width: 600px) {
+    .nsol-form [class*="nsol-field-width-"] { width: 100% !important; }
+    .nsol-form-layout-horizontal .nsol-field { display: block; margin-right: 0; }
+    .nsol-likert-table { display: block; overflow-x: auto; }
+    .nsol-input, .nsol-textarea, .nsol-select { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .nsol-form * { transition: none !important; animation-duration: 2s; } }
+.nsol-progress-bar { margin-bottom: 0; }
+.nsol-progress-steps { margin-bottom: 20px; }

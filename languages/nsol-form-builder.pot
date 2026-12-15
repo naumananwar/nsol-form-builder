@@ -1,0 +1,1467 @@
+# Translation file for NSOL Form Builder.
+# Copyright (C) 2026 NSOL Form Builder
+# This file is distributed under the same license as the NSOL Form Builder package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: NSOL Form Builder 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nsol-form-"
+"builder\n"
+"POT-Creation-Date: 2026-07-10 16:22+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: xgettext\n"
+
+#: includes/class-ajax.php:40 includes/class-ajax.php:63
+#: includes/class-ajax.php:108 includes/class-ajax.php:137
+#: includes/class-ajax.php:185 includes/class-ajax.php:199
+#: includes/class-ajax.php:411 includes/class-builder.php:24
+#: includes/class-builder.php:35 includes/class-builder.php:62
+msgid "Permission denied."
+msgstr ""
+
+#: includes/class-ajax.php:47 includes/class-ajax.php:115
+#: includes/class-ajax.php:242 includes/class-ajax.php:419
+#: includes/class-shortcode.php:22
+msgid "Form not found."
+msgstr ""
+
+#: includes/class-ajax.php:71 includes/class-templates.php:419
+msgid "Template not found."
+msgstr ""
+
+#: includes/class-ajax.php:83
+msgid "Could not create form from template."
+msgstr ""
+
+#: includes/class-ajax.php:89 includes/class-shortcode.php:157
+#: includes/class-post-type.php:79 templates/admin/template-preview.php:15
+msgid "Submit"
+msgstr ""
+
+#: includes/class-ajax.php:90 includes/class-ajax.php:327
+#: includes/class-post-type.php:80
+msgid "Thank you for your submission!"
+msgstr ""
+
+#: includes/class-ajax.php:94
+#, php-format
+msgid "New submission: %s"
+msgstr ""
+
+#: includes/class-ajax.php:100
+msgid "Template imported successfully. Redirecting to editor..."
+msgstr ""
+
+#: includes/class-ajax.php:141
+msgid "No file uploaded."
+msgstr ""
+
+#: includes/class-ajax.php:146
+msgid "Invalid file type. Please upload a JSON file."
+msgstr ""
+
+#: includes/class-ajax.php:153
+msgid "Invalid import file."
+msgstr ""
+
+#: includes/class-ajax.php:163
+msgid "Could not import form."
+msgstr ""
+
+#: includes/class-ajax.php:177
+msgid "Form imported successfully."
+msgstr ""
+
+#: includes/class-ajax.php:190
+msgid "Entry deleted."
+msgstr ""
+
+#: includes/class-ajax.php:192
+msgid "Could not delete entry."
+msgstr ""
+
+#: includes/class-ajax.php:215
+msgid "Entries updated."
+msgstr ""
+
+#: includes/class-ajax.php:220
+msgid "Entries deleted."
+msgstr ""
+
+#: includes/class-ajax.php:223
+msgid "No changes made."
+msgstr ""
+
+#: includes/class-ajax.php:228 includes/class-ajax.php:395
+msgid "Invalid request."
+msgstr ""
+
+#: includes/class-ajax.php:234
+msgid "Security check failed."
+msgstr ""
+
+#: includes/class-ajax.php:248
+msgid "Spam detected."
+msgstr ""
+
+#: includes/class-ajax.php:267
+msgid "Incorrect answer. Please try again."
+msgstr ""
+
+#: includes/class-ajax.php:273
+#, php-format
+msgid "%s is required."
+msgstr ""
+
+#: includes/class-ajax.php:278
+#, php-format
+msgid "Please enter a valid email address for %s."
+msgstr ""
+
+#: includes/class-ajax.php:284
+#, php-format
+msgid "%s must be a number."
+msgstr ""
+
+#: includes/class-ajax.php:288
+#, php-format
+msgid "%s must be at least %s."
+msgstr ""
+
+#: includes/class-ajax.php:291
+#, php-format
+msgid "%s must be at most %s."
+msgstr ""
+
+#: includes/class-ajax.php:309
+msgid "Please correct the errors below."
+msgstr ""
+
+#: includes/class-ajax.php:332
+msgid "Could not save your submission. Please try again."
+msgstr ""
+
+#: includes/class-ajax.php:350
+msgid "File upload failed."
+msgstr ""
+
+#: includes/class-ajax.php:355
+#, php-format
+msgid "File size exceeds the maximum allowed size of %d MB."
+msgstr ""
+
+#: includes/class-ajax.php:361
+msgid "File type is not allowed."
+msgstr ""
+
+#: includes/class-ajax.php:426
+msgid "No entries to export."
+msgstr ""
+
+#: includes/class-ajax.php:430
+msgid "Entry ID"
+msgstr ""
+
+#: includes/class-ajax.php:430 includes/class-fields.php:61
+#: templates/admin/form-listing.php:31 templates/admin/entries-list.php:92
+msgid "Date"
+msgstr ""
+
+#: includes/class-ajax.php:430 templates/admin/entries-list.php:91
+msgid "Status"
+msgstr ""
+
+#: includes/class-shortcode.php:29
+msgid "This form has no fields."
+msgstr ""
+
+#: includes/class-shortcode.php:33
+msgid "Please log in to view this form."
+msgstr ""
+
+#: includes/class-shortcode.php:39
+msgid "Sorry, this form has reached the maximum number of entries."
+msgstr ""
+
+#: includes/class-shortcode.php:48
+msgid "This form is not yet available."
+msgstr ""
+
+#: includes/class-shortcode.php:54
+msgid "This form is no longer accepting submissions."
+msgstr ""
+
+#: includes/class-shortcode.php:131 includes/class-fields.php:173
+msgid "Previous"
+msgstr ""
+
+#: includes/class-shortcode.php:136 includes/class-fields.php:173
+msgid "Next"
+msgstr ""
+
+#: includes/class-shortcode.php:399
+#, php-format
+msgid "Allowed: %s, Max size: %d MB"
+msgstr ""
+
+#: includes/class-shortcode.php:454
+#, php-format
+msgid "What is %d + %d?"
+msgstr ""
+
+#: includes/class-shortcode.php:525
+msgid "Not Likely"
+msgstr ""
+
+#: includes/class-shortcode.php:526
+msgid "Extremely Likely"
+msgstr ""
+
+#: includes/class-shortcode.php:562
+msgid "Clear"
+msgstr ""
+
+#: includes/class-templates.php:11
+msgid "Contact Form"
+msgstr ""
+
+#: includes/class-templates.php:12
+msgid "Simple contact form with name, email, subject, and message."
+msgstr ""
+
+#: includes/class-templates.php:16
+msgid "Newsletter Signup"
+msgstr ""
+
+#: includes/class-templates.php:17
+msgid "Email subscription form for newsletter signups."
+msgstr ""
+
+#: includes/class-templates.php:21
+msgid "Registration Form"
+msgstr ""
+
+#: includes/class-templates.php:22
+msgid "User registration with name, email, password, and preferences."
+msgstr ""
+
+#: includes/class-templates.php:26
+msgid "Appointment Booking"
+msgstr ""
+
+#: includes/class-templates.php:27
+msgid "Book appointments with date, time, and service selection."
+msgstr ""
+
+#: includes/class-templates.php:31
+msgid "Customer Survey"
+msgstr ""
+
+#: includes/class-templates.php:32
+msgid "Collect customer feedback with ratings and open-ended questions."
+msgstr ""
+
+#: includes/class-templates.php:36
+msgid "Quote Request"
+msgstr ""
+
+#: includes/class-templates.php:37
+msgid "Request a quote with project details and contact information."
+msgstr ""
+
+#: includes/class-templates.php:41
+msgid "Job Application"
+msgstr ""
+
+#: includes/class-templates.php:42
+msgid "Job application with personal info, resume upload, and cover letter."
+msgstr ""
+
+#: includes/class-templates.php:46
+msgid "Event RSVP"
+msgstr ""
+
+#: includes/class-templates.php:47
+msgid "RSVP form with guest count, dietary preferences, and message."
+msgstr ""
+
+#: includes/class-templates.php:51
+msgid "Feedback Form"
+msgstr ""
+
+#: includes/class-templates.php:52
+msgid "Quick feedback form with rating and comments."
+msgstr ""
+
+#: includes/class-templates.php:56
+msgid "Donation Form"
+msgstr ""
+
+#: includes/class-templates.php:57
+msgid "Donation form with amount selection and payment details."
+msgstr ""
+
+#: includes/class-templates.php:61
+msgid "Support Ticket"
+msgstr ""
+
+#: includes/class-templates.php:62
+msgid "Support ticket form with priority, department, and description."
+msgstr ""
+
+#: includes/class-templates.php:66
+msgid "Order Form"
+msgstr ""
+
+#: includes/class-templates.php:67
+msgid "Product order form with quantity, options, and contact details."
+msgstr ""
+
+#: includes/class-templates.php:71
+msgid "Quiz / Assessment"
+msgstr ""
+
+#: includes/class-templates.php:72
+msgid "Multi-choice quiz with scoring logic."
+msgstr ""
+
+#: includes/class-templates.php:76
+msgid "Volunteer Signup"
+msgstr ""
+
+#: includes/class-templates.php:77
+msgid "Volunteer registration with availability and skills selection."
+msgstr ""
+
+#: includes/class-templates.php:81
+msgid "Waitlist Signup"
+msgstr ""
+
+#: includes/class-templates.php:82
+msgid "Join a waitlist with name, email, and preferences."
+msgstr ""
+
+#: includes/class-templates.php:90
+msgid "Business"
+msgstr ""
+
+#: includes/class-templates.php:91
+msgid "Marketing"
+msgstr ""
+
+#: includes/class-templates.php:92
+msgid "Feedback"
+msgstr ""
+
+#: includes/class-templates.php:93
+msgid "Events"
+msgstr ""
+
+#: includes/class-templates.php:94
+msgid "HR"
+msgstr ""
+
+#: includes/class-templates.php:95
+msgid "Education"
+msgstr ""
+
+#: includes/class-templates.php:96
+msgid "E-Commerce"
+msgstr ""
+
+#: includes/class-templates.php:97
+msgid "Non-Profit"
+msgstr ""
+
+#: includes/class-templates.php:107 includes/class-templates.php:183
+#: includes/class-templates.php:349
+msgid "Your Name"
+msgstr ""
+
+#: includes/class-templates.php:114
+msgid "Your Email"
+msgstr ""
+
+#: includes/class-templates.php:121
+msgid "Subject"
+msgstr ""
+
+#: includes/class-templates.php:128
+msgid "Message"
+msgstr ""
+
+#: includes/class-templates.php:138
+msgid "First Name"
+msgstr ""
+
+#: includes/class-templates.php:144 includes/class-templates.php:164
+#: includes/class-templates.php:283 includes/class-templates.php:316
+msgid "Email Address"
+msgstr ""
+
+#: includes/class-templates.php:150
+msgid "Frequency"
+msgstr ""
+
+#: includes/class-templates.php:158 includes/class-templates.php:310
+#: includes/class-templates.php:383
+msgid "Full Name"
+msgstr ""
+
+#: includes/class-templates.php:170 includes/class-templates.php:322
+msgid "Phone Number"
+msgstr ""
+
+#: includes/class-templates.php:175
+msgid "Interests"
+msgstr ""
+
+#: includes/class-templates.php:189 includes/class-templates.php:355
+#: includes/class-templates.php:389 includes/class-fields.php:16
+#: templates/admin/form-builder.php:88
+msgid "Email"
+msgstr ""
+
+#: includes/class-templates.php:195
+msgid "Preferred Date"
+msgstr ""
+
+#: includes/class-templates.php:201
+msgid "Preferred Time"
+msgstr ""
+
+#: includes/class-templates.php:207
+msgid "Service"
+msgstr ""
+
+#: includes/class-templates.php:214
+msgid "Additional Notes"
+msgstr ""
+
+#: includes/class-templates.php:222
+msgid "Overall Satisfaction"
+msgstr ""
+
+#: includes/class-templates.php:229
+msgid "How did you hear about us?"
+msgstr ""
+
+#: includes/class-templates.php:235
+msgid "Which services did you use?"
+msgstr ""
+
+#: includes/class-templates.php:241
+msgid "Additional Comments"
+msgstr ""
+
+#: includes/class-templates.php:249
+msgid "Rate your experience"
+msgstr ""
+
+#: includes/class-templates.php:256
+msgid "Would you recommend us?"
+msgstr ""
+
+#: includes/class-templates.php:263
+msgid "Tell us more"
+msgstr ""
+
+#: includes/class-templates.php:271
+msgid "Company Name"
+msgstr ""
+
+#: includes/class-templates.php:277
+msgid "Contact Person"
+msgstr ""
+
+#: includes/class-templates.php:289 includes/class-fields.php:26
+msgid "Phone"
+msgstr ""
+
+#: includes/class-templates.php:294
+msgid "Project Type"
+msgstr ""
+
+#: includes/class-templates.php:301
+msgid "Project Details"
+msgstr ""
+
+#: includes/class-templates.php:327
+msgid "Upload Resume"
+msgstr ""
+
+#: includes/class-templates.php:335
+msgid "Cover Letter"
+msgstr ""
+
+#: includes/class-templates.php:341
+msgid "How did you hear about this position?"
+msgstr ""
+
+#: includes/class-templates.php:361
+msgid "Will you attend?"
+msgstr ""
+
+#: includes/class-templates.php:368
+msgid "Number of Guests"
+msgstr ""
+
+#: includes/class-templates.php:375
+msgid "Dietary Requirements"
+msgstr ""
+
+#: includes/class-templates.php:395
+msgid "Donation Amount"
+msgstr ""
+
+#: includes/class-templates.php:402
+msgid "I would like to receive updates"
+msgstr ""
+
+#: includes/class-entries.php:210
+msgid "Entry not found."
+msgstr ""
+
+#: includes/class-main.php:61 includes/class-main.php:62
+#: includes/class-post-type.php:13 includes/class-post-type.php:24
+#: includes/class-elementor.php:26 templates/admin/form-listing.php:2
+msgid "NSOL Forms"
+msgstr ""
+
+#: includes/class-main.php:72 includes/class-main.php:73
+#: includes/class-post-type.php:23 templates/admin/entries-list.php:13
+msgid "All Forms"
+msgstr ""
+
+#: includes/class-main.php:81 includes/class-post-type.php:15
+#: includes/class-post-type.php:16 templates/admin/form-builder.php:3
+msgid "Add New Form"
+msgstr ""
+
+#: includes/class-main.php:82 templates/admin/form-listing.php:4
+msgid "Add New"
+msgstr ""
+
+#: includes/class-main.php:90 includes/class-main.php:91
+#: templates/admin/form-listing.php:29
+msgid "Entries"
+msgstr ""
+
+#: includes/class-main.php:99 includes/class-main.php:100
+msgid "Templates"
+msgstr ""
+
+#: includes/class-main.php:108 includes/class-main.php:109
+#: includes/class-main.php:201
+msgid "Settings"
+msgstr ""
+
+#: includes/class-main.php:117 includes/class-main.php:118
+msgid "Help"
+msgstr ""
+
+#: includes/class-main.php:159
+msgid "Are you sure you want to delete this form?"
+msgstr ""
+
+#: includes/class-main.php:160
+msgid "Are you sure you want to delete this field?"
+msgstr ""
+
+#: includes/class-main.php:161 includes/class-builder.php:128
+msgid "Form saved successfully."
+msgstr ""
+
+#: includes/class-main.php:162
+msgid "An error occurred. Please try again."
+msgstr ""
+
+#: includes/class-main.php:163
+msgid "Are you sure you want to delete this entry?"
+msgstr ""
+
+#: includes/class-main.php:164
+msgid "No forms found. Create your first form!"
+msgstr ""
+
+#: includes/class-main.php:187
+msgid "Connection error. Please try again."
+msgstr ""
+
+#: includes/class-main.php:188
+#, php-format
+msgid "You can upload a maximum of %d file(s)."
+msgstr ""
+
+#: includes/class-main.php:189
+msgid "File size exceeds the maximum allowed size."
+msgstr ""
+
+#: includes/class-main.php:200
+msgid "Forms"
+msgstr ""
+
+#: includes/class-main.php:212
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-block.php:28 includes/class-elementor.php:48
+msgid "NSOL Form"
+msgstr ""
+
+#: includes/class-block.php:29
+msgid "Display an NSOL Form Builder form."
+msgstr ""
+
+#: includes/class-block.php:30 includes/class-elementor.php:81
+msgid "Select Form"
+msgstr ""
+
+#: includes/class-block.php:31
+msgid "No forms found. Create one first!"
+msgstr ""
+
+#: includes/class-block.php:32
+msgid "Choose a form to display"
+msgstr ""
+
+#: includes/class-block.php:57
+msgid "Select a form to display."
+msgstr ""
+
+#: includes/class-builder.php:28
+msgid "Form duplicated successfully."
+msgstr ""
+
+#: includes/class-builder.php:38
+msgid "Form deleted."
+msgstr ""
+
+#: includes/class-builder.php:69
+msgid "Untitled Form"
+msgstr ""
+
+#: includes/class-builder.php:92
+msgid "Could not create form."
+msgstr ""
+
+#: includes/class-builder.php:105
+msgid "Invalid JSON data."
+msgstr ""
+
+#: includes/class-post-type.php:14 includes/class-elementor.php:67
+msgid "Form"
+msgstr ""
+
+#: includes/class-post-type.php:17 templates/admin/form-builder.php:3
+msgid "Edit Form"
+msgstr ""
+
+#: includes/class-post-type.php:18
+msgid "New Form"
+msgstr ""
+
+#: includes/class-post-type.php:19
+msgid "View Form"
+msgstr ""
+
+#: includes/class-post-type.php:20
+msgid "Search Forms"
+msgstr ""
+
+#: includes/class-post-type.php:21
+msgid "No forms found."
+msgstr ""
+
+#: includes/class-post-type.php:22
+msgid "No forms found in Trash."
+msgstr ""
+
+#: includes/class-post-type.php:108
+msgid "New form submission: {form_title}"
+msgstr ""
+
+#: includes/class-post-type.php:112
+msgid "Thank you for your submission"
+msgstr ""
+
+#: includes/class-post-type.php:133 templates/admin/form-listing.php:52
+msgid "Copy"
+msgstr ""
+
+#: includes/class-elementor.php:73
+msgid "Select a form..."
+msgstr ""
+
+#: includes/class-elementor.php:98
+msgid "Please select a form."
+msgstr ""
+
+#: includes/class-email.php:142
+msgid "Submitted via"
+msgstr ""
+
+#: includes/class-fields.php:11
+msgid "Single Line Text"
+msgstr ""
+
+#: includes/class-fields.php:21
+msgid "Number"
+msgstr ""
+
+#: includes/class-fields.php:31
+msgid "URL"
+msgstr ""
+
+#: includes/class-fields.php:36
+msgid "Paragraph Text"
+msgstr ""
+
+#: includes/class-fields.php:41
+msgid "Dropdown"
+msgstr ""
+
+#: includes/class-fields.php:46
+msgid "Radio Buttons"
+msgstr ""
+
+#: includes/class-fields.php:51
+msgid "Checkboxes"
+msgstr ""
+
+#: includes/class-fields.php:56
+msgid "Multi-Select"
+msgstr ""
+
+#: includes/class-fields.php:66
+msgid "Time"
+msgstr ""
+
+#: includes/class-fields.php:71
+msgid "File Upload"
+msgstr ""
+
+#: includes/class-fields.php:76
+msgid "Rating"
+msgstr ""
+
+#: includes/class-fields.php:81
+msgid "Likert Scale"
+msgstr ""
+
+#: includes/class-fields.php:86
+msgid "NPS Score"
+msgstr ""
+
+#: includes/class-fields.php:91
+msgid "Signature"
+msgstr ""
+
+#: includes/class-fields.php:96
+msgid "HTML Content"
+msgstr ""
+
+#: includes/class-fields.php:101
+msgid "Divider"
+msgstr ""
+
+#: includes/class-fields.php:106
+msgid "Page Break"
+msgstr ""
+
+#: includes/class-fields.php:111
+msgid "Heading"
+msgstr ""
+
+#: includes/class-fields.php:116
+msgid "Paragraph"
+msgstr ""
+
+#: includes/class-fields.php:121
+msgid "Hidden Field"
+msgstr ""
+
+#: includes/class-fields.php:126
+msgid "Math CAPTCHA"
+msgstr ""
+
+#: includes/class-fields.php:171
+msgid "Your HTML content here."
+msgstr ""
+
+#: includes/class-fields.php:174
+msgid "Section Heading"
+msgstr ""
+
+#: includes/class-fields.php:175
+msgid "This is a descriptive paragraph for your form."
+msgstr ""
+
+#: includes/class-fields.php:185
+msgid "Standard Fields"
+msgstr ""
+
+#: includes/class-fields.php:186
+msgid "Choice Fields"
+msgstr ""
+
+#: includes/class-fields.php:187
+msgid "Advanced Fields"
+msgstr ""
+
+#: includes/class-fields.php:188
+msgid "Layout Fields"
+msgstr ""
+
+#: templates/admin/form-listing.php:7
+msgid "From Template"
+msgstr ""
+
+#: templates/admin/form-listing.php:16
+msgid "No forms yet!"
+msgstr ""
+
+#: templates/admin/form-listing.php:17
+msgid "Create your first form to start collecting submissions."
+msgstr ""
+
+#: templates/admin/form-listing.php:19
+msgid "Create Your First Form"
+msgstr ""
+
+#: templates/admin/form-listing.php:26
+msgid "Title"
+msgstr ""
+
+#: templates/admin/form-listing.php:27 templates/admin/help.php:19
+msgid "Shortcode"
+msgstr ""
+
+#: templates/admin/form-listing.php:28
+msgid "Fields"
+msgstr ""
+
+#: templates/admin/form-listing.php:30
+msgid "Views"
+msgstr ""
+
+#: templates/admin/form-listing.php:32 templates/admin/entries-list.php:93
+msgid "Actions"
+msgstr ""
+
+#: templates/admin/form-listing.php:64
+msgid "Edit"
+msgstr ""
+
+#: templates/admin/form-listing.php:67
+msgid "Duplicate"
+msgstr ""
+
+#: templates/admin/form-listing.php:70 templates/admin/form-builder.php:199
+msgid "Export"
+msgstr ""
+
+#: templates/admin/form-listing.php:73
+msgid "Are you sure you want to delete this form? All entries will be deleted."
+msgstr ""
+
+#: templates/admin/form-listing.php:73 templates/admin/entries-list.php:73
+#: templates/admin/entries-list.php:129 templates/admin/entry-view.php:35
+msgid "Delete"
+msgstr ""
+
+#: templates/admin/settings.php:2
+msgid "NSOL Form Builder Settings"
+msgstr ""
+
+#: templates/admin/settings.php:9
+msgid "reCAPTCHA"
+msgstr ""
+
+#: templates/admin/settings.php:10
+msgid "Configure Google reCAPTCHA to protect your forms from spam."
+msgstr ""
+
+#: templates/admin/settings.php:13
+msgid "reCAPTCHA Version"
+msgstr ""
+
+#: templates/admin/settings.php:16
+msgid "v2 (I'm not a robot)"
+msgstr ""
+
+#: templates/admin/settings.php:17
+msgid "v3 (Invisible)"
+msgstr ""
+
+#: templates/admin/settings.php:22
+msgid "Site Key"
+msgstr ""
+
+#: templates/admin/settings.php:26
+msgid "Secret Key"
+msgstr ""
+
+#: templates/admin/settings.php:33
+msgid "Email Settings"
+msgstr ""
+
+#: templates/admin/settings.php:34
+msgid "Default sender information for email notifications."
+msgstr ""
+
+#: templates/admin/settings.php:37
+msgid "Default From Name"
+msgstr ""
+
+#: templates/admin/settings.php:41
+msgid "Default From Email"
+msgstr ""
+
+#: templates/admin/settings.php:49 templates/admin/form-builder.php:73
+#: templates/admin/form-builder.php:186
+msgid "Save Settings"
+msgstr ""
+
+#: templates/admin/templates.php:2
+msgid "Form Templates"
+msgstr ""
+
+#: templates/admin/templates.php:4
+msgid "Start Blank"
+msgstr ""
+
+#: templates/admin/templates.php:8
+msgid ""
+"Choose a pre-built template to quickly create a form. All templates are "
+"fully customizable."
+msgstr ""
+
+#: templates/admin/templates.php:28
+msgid "Use Template"
+msgstr ""
+
+#: templates/admin/templates.php:31
+msgid "Preview"
+msgstr ""
+
+#: templates/admin/form-builder.php:11
+msgid "Shortcode:"
+msgstr ""
+
+#: templates/admin/form-builder.php:18
+msgid "Form Title"
+msgstr ""
+
+#: templates/admin/form-builder.php:21
+msgid "Save Form"
+msgstr ""
+
+#: templates/admin/form-builder.php:29
+msgid "Add Fields"
+msgstr ""
+
+#: templates/admin/form-builder.php:51 templates/admin/template-preview.php:10
+msgid "Form Preview"
+msgstr ""
+
+#: templates/admin/form-builder.php:55
+msgid "Drag & drop fields here to build your form."
+msgstr ""
+
+#: templates/admin/form-builder.php:66
+msgid "Field Settings"
+msgstr ""
+
+#: templates/admin/form-builder.php:72 templates/admin/form-builder.php:185
+msgid "Close"
+msgstr ""
+
+#: templates/admin/form-builder.php:81 templates/admin/form-builder.php:195
+msgid "Form Settings"
+msgstr ""
+
+#: templates/admin/form-builder.php:87
+msgid "General"
+msgstr ""
+
+#: templates/admin/form-builder.php:89
+msgid "Restrictions"
+msgstr ""
+
+#: templates/admin/form-builder.php:95
+msgid "Submit Button Text"
+msgstr ""
+
+#: templates/admin/form-builder.php:99
+msgid "Success Message"
+msgstr ""
+
+#: templates/admin/form-builder.php:103
+msgid "Redirect URL"
+msgstr ""
+
+#: templates/admin/form-builder.php:107
+msgid "Form Layout"
+msgstr ""
+
+#: templates/admin/form-builder.php:110
+msgid "Vertical"
+msgstr ""
+
+#: templates/admin/form-builder.php:111
+msgid "Horizontal"
+msgstr ""
+
+#: templates/admin/form-builder.php:116
+msgid "CSS Class"
+msgstr ""
+
+#: templates/admin/form-builder.php:120
+msgid "Honeypot Anti-Spam"
+msgstr ""
+
+#: templates/admin/form-builder.php:124
+msgid "Enable Analytics"
+msgstr ""
+
+#: templates/admin/form-builder.php:132
+msgid "Send Admin Email"
+msgstr ""
+
+#: templates/admin/form-builder.php:136
+msgid "Admin Email To"
+msgstr ""
+
+#: templates/admin/form-builder.php:137
+msgid "Comma-separated emails. Smart tags: {form_title}, {site_name}"
+msgstr ""
+
+#: templates/admin/form-builder.php:140
+msgid "Admin Email Subject"
+msgstr ""
+
+#: templates/admin/form-builder.php:144
+msgid "Send User Auto-Responder"
+msgstr ""
+
+#: templates/admin/form-builder.php:148
+msgid "User Email Field"
+msgstr ""
+
+#: templates/admin/form-builder.php:151
+msgid "Select field..."
+msgstr ""
+
+#: templates/admin/form-builder.php:156
+msgid "User Email Subject"
+msgstr ""
+
+#: templates/admin/form-builder.php:164
+msgid "Limit Entries"
+msgstr ""
+
+#: templates/admin/form-builder.php:165
+msgid "0 = unlimited"
+msgstr ""
+
+#: templates/admin/form-builder.php:168
+msgid "Schedule Start"
+msgstr ""
+
+#: templates/admin/form-builder.php:172
+msgid "Schedule End"
+msgstr ""
+
+#: templates/admin/form-builder.php:176
+msgid "Require Login"
+msgstr ""
+
+#: templates/admin/form-builder.php:203
+msgid "Import"
+msgstr ""
+
+#: templates/admin/template-preview.php:2
+#, php-format
+msgid "Template: %s"
+msgstr ""
+
+#: templates/admin/template-preview.php:4
+msgid "Back to Templates"
+msgstr ""
+
+#: templates/admin/template-preview.php:26
+msgid "Template Details"
+msgstr ""
+
+#: templates/admin/template-preview.php:28
+msgid "Name:"
+msgstr ""
+
+#: templates/admin/template-preview.php:29
+msgid "Description:"
+msgstr ""
+
+#: templates/admin/template-preview.php:30
+msgid "Category:"
+msgstr ""
+
+#: templates/admin/template-preview.php:31
+msgid "Fields:"
+msgstr ""
+
+#: templates/admin/template-preview.php:34
+msgid "Included Fields"
+msgstr ""
+
+#: templates/admin/template-preview.php:48
+msgid "Use This Template"
+msgstr ""
+
+#: templates/admin/entries-list.php:2
+msgid "Form Entries"
+msgstr ""
+
+#: templates/admin/entries-list.php:4
+msgid "Back to Forms"
+msgstr ""
+
+#: templates/admin/entries-list.php:11
+msgid "Select Form:"
+msgstr ""
+
+#: templates/admin/entries-list.php:28
+msgid "Select a form to view entries"
+msgstr ""
+
+#: templates/admin/entries-list.php:29
+msgid "Choose a form from the dropdown above to view its submissions."
+msgstr ""
+
+#: templates/admin/entries-list.php:49
+msgid "entries"
+msgstr ""
+
+#: templates/admin/entries-list.php:53
+msgid "Export CSV"
+msgstr ""
+
+#: templates/admin/entries-list.php:56
+msgid "Export JSON"
+msgstr ""
+
+#: templates/admin/entries-list.php:64
+msgid "Search entries..."
+msgstr ""
+
+#: templates/admin/entries-list.php:65
+msgid "Search"
+msgstr ""
+
+#: templates/admin/entries-list.php:70
+msgid "Bulk Actions"
+msgstr ""
+
+#: templates/admin/entries-list.php:71
+msgid "Mark as Read"
+msgstr ""
+
+#: templates/admin/entries-list.php:72
+msgid "Mark as Unread"
+msgstr ""
+
+#: templates/admin/entries-list.php:75
+msgid "Apply"
+msgstr ""
+
+#: templates/admin/entries-list.php:80
+msgid "No entries found."
+msgstr ""
+
+#: templates/admin/entries-list.php:87
+msgid "ID"
+msgstr ""
+
+#: templates/admin/entries-list.php:126
+msgid "View"
+msgstr ""
+
+#: templates/admin/entries-list.php:141
+#, php-format
+msgid "%d entries"
+msgstr ""
+
+#: templates/admin/help.php:2
+msgid "Help & Documentation"
+msgstr ""
+
+#: templates/admin/help.php:7
+msgid "Getting Started"
+msgstr ""
+
+#: templates/admin/help.php:9
+msgid "Go to NSOL Forms &rarr; Add New to create your first form."
+msgstr ""
+
+#: templates/admin/help.php:10
+msgid ""
+"Give your form a title and drag fields from the left panel into the preview "
+"area."
+msgstr ""
+
+#: templates/admin/help.php:11
+msgid ""
+"Click on any field to configure its settings (label, placeholder, required, "
+"etc.)."
+msgstr ""
+
+#: templates/admin/help.php:12
+msgid ""
+"Use the Form Settings button to configure email notifications, restrictions, "
+"and more."
+msgstr ""
+
+#: templates/admin/help.php:13
+msgid ""
+"Save your form and copy the shortcode to display it on any page or post."
+msgstr ""
+
+#: templates/admin/help.php:18
+msgid "Displaying Forms"
+msgstr ""
+
+#: templates/admin/help.php:20
+msgid "Use the shortcode to display your form anywhere on your site:"
+msgstr ""
+
+#: templates/admin/help.php:22
+msgid "Replace 123 with your form ID."
+msgstr ""
+
+#: templates/admin/help.php:24
+msgid "Gutenberg Block"
+msgstr ""
+
+#: templates/admin/help.php:25
+msgid ""
+"In the Block Editor, search for \"NSOL Form\" and select your form from the "
+"dropdown."
+msgstr ""
+
+#: templates/admin/help.php:27
+msgid "Elementor Widget"
+msgstr ""
+
+#: templates/admin/help.php:28
+msgid ""
+"In Elementor, search for \"NSOL Form\" in the widgets panel and select your "
+"form."
+msgstr ""
+
+#: templates/admin/help.php:30
+msgid "PHP Code"
+msgstr ""
+
+#: templates/admin/help.php:31
+msgid "You can also embed a form directly in your theme templates:"
+msgstr ""
+
+#: templates/admin/help.php:36
+msgid "Smart Tags"
+msgstr ""
+
+#: templates/admin/help.php:37
+msgid ""
+"Smart tags can be used in email subject lines and notification settings:"
+msgstr ""
+
+#: templates/admin/help.php:39
+msgid "Tag"
+msgstr ""
+
+#: templates/admin/help.php:39 templates/admin/help.php:57
+msgid "Description"
+msgstr ""
+
+#: templates/admin/help.php:40
+msgid "The form title"
+msgstr ""
+
+#: templates/admin/help.php:41
+msgid "The form ID"
+msgstr ""
+
+#: templates/admin/help.php:42
+msgid "The entry ID"
+msgstr ""
+
+#: templates/admin/help.php:43
+msgid "All form fields in an HTML table"
+msgstr ""
+
+#: templates/admin/help.php:44
+msgid "Your site name"
+msgstr ""
+
+#: templates/admin/help.php:45
+msgid "Your site URL"
+msgstr ""
+
+#: templates/admin/help.php:46
+msgid "WordPress admin email"
+msgstr ""
+
+#: templates/admin/help.php:47
+msgid "Current date"
+msgstr ""
+
+#: templates/admin/help.php:48
+msgid "Current time"
+msgstr ""
+
+#: templates/admin/help.php:49
+msgid "Value of any field (replace field_id with the actual field ID)"
+msgstr ""
+
+#: templates/admin/help.php:54
+msgid "Available Hooks"
+msgstr ""
+
+#: templates/admin/help.php:55
+msgid "Developers can extend the plugin with these hooks:"
+msgstr ""
+
+#: templates/admin/help.php:57
+msgid "Hook"
+msgstr ""
+
+#: templates/admin/help.php:58
+msgid ""
+"Fires after a form submission is saved. Args: form_id, entry_id, fields_data"
+msgstr ""
+
+#: templates/admin/help.php:59
+msgid "Fires before a form is rendered. Args: form_id"
+msgstr ""
+
+#: templates/admin/help.php:60
+msgid "Filter the HTML of a rendered field. Args: html, field, form_id"
+msgstr ""
+
+#: templates/admin/help.php:61
+msgid "Filter email headers. Args: headers, form_id"
+msgstr ""
+
+#: templates/admin/help.php:66
+msgid "FAQ"
+msgstr ""
+
+#: templates/admin/help.php:68
+msgid "Can I use reCAPTCHA?"
+msgstr ""
+
+#: templates/admin/help.php:69
+msgid ""
+"Yes, go to NSOL Forms &rarr; Settings and enter your reCAPTCHA site and "
+"secret keys. Then enable reCAPTCHA in each form's settings."
+msgstr ""
+
+#: templates/admin/help.php:71
+msgid "How do I limit the number of entries?"
+msgstr ""
+
+#: templates/admin/help.php:72
+msgid ""
+"Open your form in the builder, click Form Settings, go to the Restrictions "
+"tab, and set the entry limit."
+msgstr ""
+
+#: templates/admin/help.php:74
+msgid "How do I schedule a form?"
+msgstr ""
+
+#: templates/admin/help.php:75
+msgid ""
+"In the Form Settings &rarr; Restrictions tab, set a start and end date/time "
+"for your form."
+msgstr ""
+
+#: templates/admin/help.php:77
+msgid "How do I export entries?"
+msgstr ""
+
+#: templates/admin/help.php:78
+msgid ""
+"Go to NSOL Forms &rarr; Entries, select a form, and click the Export CSV or "
+"Export JSON button."
+msgstr ""
+
+#: templates/admin/help.php:80
+msgid "Can I use this with WooCommerce?"
+msgstr ""
+
+#: templates/admin/help.php:81
+msgid ""
+"Yes, you can add forms to product pages using shortcodes, and use the "
+"contact/order form templates for lead generation."
+msgstr ""
+
+#: templates/admin/entry-view.php:2
+#, php-format
+msgid "Entry #%d"
+msgstr ""
+
+#: templates/admin/entry-view.php:4
+msgid "Back to Entries"
+msgstr ""
+
+#: templates/admin/entry-view.php:11
+msgid "Entry Details"
+msgstr ""
+
+#: templates/admin/entry-view.php:13
+msgid "Entry ID:"
+msgstr ""
+
+#: templates/admin/entry-view.php:14
+msgid "Form:"
+msgstr ""
+
+#: templates/admin/entry-view.php:15
+msgid "Status:"
+msgstr ""
+
+#: templates/admin/entry-view.php:20
+msgid "Date:"
+msgstr ""
+
+#: templates/admin/entry-view.php:21
+msgid "IP:"
+msgstr ""
+
+#: templates/admin/entry-view.php:22
+msgid "User:"
+msgstr ""
+
+#: templates/admin/entry-view.php:24
+msgid "Guest"
+msgstr ""
+
+#: templates/admin/entry-view.php:29
+msgid "Mark Read"
+msgstr ""
+
+#: templates/admin/entry-view.php:32
+msgid "Mark Unread"
+msgstr ""
+
+#: templates/admin/entry-view.php:79
+msgid "Empty"
+msgstr ""
